@@ -1,0 +1,37 @@
+body{
+font-family:Arial;
+margin:40px;
+}
+
+nav{
+margin-bottom:30px;
+}
+
+nav a{
+text-decoration:none;
+background:#8e6aa8;
+color:white;
+padding:12px 18px;
+margin-right:10px;
+border-radius:10px;
+}
+
+nav a:hover{
+background:#6e4c88;
+}
+
+.mainimg{
+width:400px;
+margin-bottom:20px;
+border-radius:10px;
+}
+
+.player{
+margin-bottom:20px;
+}
+
+.player img{
+width:200px;
+display:block;
+border-radius:10px;
+}
